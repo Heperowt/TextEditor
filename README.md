@@ -43,7 +43,7 @@ A simple yet feature-rich text editor built with Java Swing, inspired by Windows
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/lyn4c4ry/TextEditor.git
+git clone https://github.com/Heperowt/TextEditor.git
 ```
 
 2. Open the project in IntelliJ IDEA
